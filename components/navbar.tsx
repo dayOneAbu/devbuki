@@ -11,7 +11,7 @@ function NavBar() {
   items={[
      
     { label: 'About', href: '#about' },
-    { label: 'Services', href: '#services' },
+    { label: 'Tools', href: '#tools' },
     { label: 'Projects', href: '#projects' },
     { label: 'Contact', href: '#contact' }
   ]}

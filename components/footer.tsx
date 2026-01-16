@@ -27,10 +27,10 @@ export const Footer = () => {
                   <h4 className="text-white font-bold mb-6">Sitemap</h4>
                   <ul className="flex flex-col gap-3 text-sm text-muted-foreground">
                       
-                      <li><a href="#" className="hover:text-white">About</a></li>
-                      <li><a href="#" className="hover:text-white">Services</a></li>
-                      <li><a href="#" className="hover:text-white">Projects</a></li>
-                      <li><a href="#" className="hover:text-white">Contact</a></li>
+                      <li><a href="#about" className="ho        ver:text-white">About</a></li>
+                      <li><a href="#tools" className="hover:text-white">Tools</a></li>
+                      <li><a href="#projects" className="hover:text-white">Projects</a></li>
+                      <li><a href="#contact" className="hover:text-white">Contact</a></li>
                   </ul>
               </div>
                <div>
@@ -39,8 +39,8 @@ export const Footer = () => {
                       
                       <li><a href="https://www.linkedin.com/in/abubker-init-mohamed/" className="hover:text-white" target='_blank'>LinkedIn</a></li>
                       
-                      <li><a href="https://github.com/" className="hover:text-white" target='_blank'>Github</a></li>
-                      <li><a href="#" className="hover:text-white" target='_blank'>Download CV</a></li>
+                      <li><a href="https://github.com/dayoneabu" className="hover:text-white" target='_blank'>Github</a></li>
+                      {/* <li><a href="#" className="hover:text-white" target='_blank'>Download CV</a></li> */}
                       <li><a href="https://t.me/dayonedev" className="hover:text-white" target='_blank'>Telegram</a></li>
                   </ul>
               </div>
