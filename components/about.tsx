@@ -9,8 +9,12 @@ export const About = () => {
       items: ['Bachelor of Science in Information Systems  Addis Ababa University Ethiopia | 2022'],
     },
     {
-      category: 'Jobs',
-      items: ['Commercial Bank of Ethiopia — Addis Ababa, Ethiopia Junior Information Systems (IS) Officer II December 2022 – July 2025 (2 years 8 months)', 'DARSAB TRADING PLC — Addis Ababa, Ethiopia; Web Developer (Freelance) February 2022 – April 2022 (3 months)', 'Asselef Media and Communication — Addis Ababa, Ethiopia; Web Developer (Freelance) February 2025 – March 2025 (1 month)'],
+      category: 'Experience',
+      items: [
+        'Commercial Bank of Ethiopia — Addis Ababa, Ethiopia | System Developer December 2022 – July 2025 (2 years 8 months). Developing critical internal infrastructure for Ethiopia\'s largest bank. Focused on transitioning manual banking processes into secure, high-performance digital tools.',
+        'DARSAB TRADING PLC — Addis Ababa, Ethiopia; Web Developer (Freelance) February 2022 – April 2022 (3 months)',
+        'Asselef Media and Communication — Addis Ababa, Ethiopia; Web Developer (Freelance) February 2025 – March 2025 (1 month)'
+      ],
     },
     {
       category: 'Certificates',

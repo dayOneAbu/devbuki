@@ -9,22 +9,36 @@ import {
     Brain, 
     MessageCircle,
     Coffee,
-    Lightbulb
+    Lightbulb,
+    Layers,
+    Cpu
 } from 'lucide-react';
 import { Button } from './ui/button';
 import Link from 'next/link';
 
 export const HighlightGrid = () => {
     
-    const techStack = [
-        { name: "Next.js", icon: <Layout className="w-5 h-5" /> },
+    const frontendStack = [
+        { name: "Next.js 15", icon: <Layout className="w-5 h-5" /> },
+        { name: "Tailwind CSS", icon: <Layout className="w-5 h-5" /> },
+        { name: "Shadcn/UI", icon: <Layers className="w-5 h-5" /> },
+        { name: "Framer Motion", icon: <Rocket className="w-5 h-5" /> },
+    ];
+
+    const backendStack = [
+        { name: "tRPC", icon: <Code2 className="w-5 h-5" /> },
         { name: "Node.js", icon: <Server className="w-5 h-5" /> },
-        { name: "Express", icon: <Code2 className="w-5 h-5" /> },
-        { name: "PostgreSQL", icon: <Database className="w-5 h-5" /> },
-        { name: "MongoDB", icon: <Database className="w-5 h-5" /> },
-        { name: "TailwindCSS", icon: <Layout className="w-5 h-5" /> },
-        { name: "TypeScript", icon: <Code2 className="w-5 h-5" /> },
+        { name: "Payload CMS", icon: <Database className="w-5 h-5" /> },
         { name: "Prisma", icon: <Database className="w-5 h-5" /> },
+        { name: "Drizzle", icon: <Database className="w-5 h-5" /> },
+        { name: "PostgreSQL", icon: <Database className="w-5 h-5" /> },
+    ];
+
+    const aiStack = [
+        { name: "OpenAI API", icon: <Brain className="w-5 h-5" /> },
+        { name: "Vercel AI SDK", icon: <Cpu className="w-5 h-5" /> },
+        { name: "LangChain", icon: <Code2 className="w-5 h-5" /> },
+        { name: "Supabase Vector", icon: <Database className="w-5 h-5" /> },
     ];
 
     const interests = [
@@ -61,23 +75,62 @@ export const HighlightGrid = () => {
          </div>
       </div>
 
-      {/* Tech Stack */}
+      {/* Tech Stack - Functional Groups */}
       <div className="mb-24">
         <h3 className="text-2xl font-semibold mb-8 flex items-center gap-3">
             <span className="p-2 bg-blue-500/10 rounded-lg text-blue-500"><Code2 className="w-5 h-5" /></span>
             Tech Stack
         </h3>
-        <div className="flex flex-wrap gap-4">
-            {techStack.map((tech, idx) => (
-                <div 
-                    key={idx}
-                    className="flex items-center gap-3 px-5 py-3 bg-muted/30 hover:bg-muted/50 border border-white/5 rounded-xl transition-all duration-300 hover:scale-105 cursor-default"
-                >
-                    <span className="text-muted-foreground">{tech.icon}</span>
-                    <span className="font-medium text-foreground">{tech.name}</span>
-                </div>
-            ))}
+        
+        {/* Group 1: Frontend */}
+        <div className="mb-8">
+            <h4 className="text-sm font-medium text-muted-foreground uppercase tracking-wider mb-4">Group 1: Frontend</h4>
+            <div className="flex flex-wrap gap-4">
+                {frontendStack.map((tech, idx) => (
+                    <div 
+                        key={idx}
+                        className="flex items-center gap-3 px-5 py-3 bg-muted/30 hover:bg-muted/50 border border-white/5 rounded-xl transition-all duration-300 hover:scale-105 cursor-default"
+                    >
+                        <span className="text-muted-foreground">{tech.icon}</span>
+                        <span className="font-medium text-foreground">{tech.name}</span>
+                    </div>
+                ))}
+            </div>
         </div>
+
+        {/* Group 2: Backend & DB */}
+        <div className="mb-8">
+            <h4 className="text-sm font-medium text-muted-foreground uppercase tracking-wider mb-4">Group 2: Backend & Database</h4>
+            <div className="flex flex-wrap gap-4">
+                {backendStack.map((tech, idx) => (
+                    <div 
+                        key={idx}
+                        className="flex items-center gap-3 px-5 py-3 bg-muted/30 hover:bg-muted/50 border border-white/5 rounded-xl transition-all duration-300 hover:scale-105 cursor-default"
+                    >
+                        <span className="text-muted-foreground">{tech.icon}</span>
+                        <span className="font-medium text-foreground">{tech.name}</span>
+                    </div>
+                ))}
+            </div>
+        </div>
+
+        {/* Group 3: AI & Automation */}
+        <div className="mb-8">
+            <h4 className="text-sm font-medium text-muted-foreground uppercase tracking-wider mb-4">Group 3: AI & Automation</h4>
+            <div className="flex flex-wrap gap-4">
+                {aiStack.map((tech, idx) => (
+                    <div 
+                        key={idx}
+                        className="flex items-center gap-3 px-5 py-3 bg-muted/30 hover:bg-muted/50 border border-white/5 rounded-xl transition-all duration-300 hover:scale-105 cursor-default"
+                    >
+                        <span className="text-muted-foreground">{tech.icon}</span>
+                        <span className="font-medium text-foreground">{tech.name}</span>
+                    </div>
+                ))}
+            </div>
+        </div>
+
+      
       </div>
 
       {/* Interests */}
@@ -105,11 +158,10 @@ export const HighlightGrid = () => {
 
 
          <h3 className="text-3xl md:text-4xl font-light text-foreground mb-8 text-center max-w-4xl mx-auto leading-normal">
-            Got an idea?<span className="inline-flex p-1 bg-purple-500/20 rounded-md mx-1 align-middle">🔮</span>lets make it happen <span className="inline-flex p-1 bg-blue-500/20 rounded-md mx-1 align-middle">🚀</span>  If you get an idea or project in mind, let&apos;s talk about it. <span className="inline-flex p-1 bg-green-500/20 rounded-md mx-1 align-middle">🧪</span>
+            Got an idea? lets make it happen   If you get an idea or project in mind, let&apos;s talk about it.  
             
             and see where it leads. 
-                    I&apos;m open to discussing 
-             <span className="inline-flex p-1 bg-yellow-500/20 rounded-md mx-1 align-middle">new opportunities</span> with <span className="inline-flex p-1 bg-red-500/20 rounded-md mx-1 align-middle">startups, and the future of tech. </span>
+                    
 </h3>
     <Link target='_blank' href={'https://t.me/buik4allgh'} className="pt-4">
                      <Button className="px-8 py-4 bg-white text-black font-bold rounded-full hover:bg-zinc-200 transition-transform active:scale-95 flex items-center gap-2 mx-auto">

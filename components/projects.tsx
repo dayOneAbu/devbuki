@@ -4,13 +4,13 @@ import { ArrowUpRight, GitFork, Star } from 'lucide-react';
 
 const GITHUB_USERNAME = 'DayOneAbu';
 // Repos to showcase (exact repo names from GitHub)
-const SELECTED_REPOS: string[] = [
-  'alx-system_engineering-devops',
-  'celavie-frontend',
-  'hotel_reservation',
-  'internship_manegment_system-php',
+const SELECTED_REPOS:string[] = [
+  'aselef-media-cms',
+  'IPAM',
   'RAG-chat',
-  'Xclone',
+  'celavie-frontend',
+  'combank',
+  'internship_manegment_system-php',
 ];
 
 type GitHubRepo = {
@@ -99,11 +99,13 @@ export const Projects = () => {
 
     if (GITHUB_USERNAME && GITHUB_USERNAME.trim() !== '') {
       fetchGitHubData();
+
     } else {
       setLoading(false);
       setError('Set your GitHub username in the Projects section.');
     }
   }, []);
+  console.log(repos)
 
   return (
     <section id="projects" className="py-24 px-6 max-w-7xl mx-auto">

@@ -3,6 +3,7 @@ import { ArrowRight } from 'lucide-react';
 import { SplitText } from '@/components/ui/split-text';
 import { Button } from '@/components/ui/button';
 import Image from 'next/image';
+import Link from 'next/link';
 
 export const Hero = () => {
   return (
@@ -10,23 +11,41 @@ export const Hero = () => {
       <div className="flex flex-col gap-12">
         {/* Top Section */}
         <div className="flex flex-col gap-6">
+          {/* Upwork-style headline */}
+          <div className="flex flex-wrap items-center gap-3 text-sm md:text-base text-muted-foreground">
+            <span className="px-3 py-1 rounded-full bg-accent/10 text-accent font-medium">Next.js & tRPC Specialist</span>
+            <span className="hidden md:inline">•</span>
+            <span>Production-Ready MVPs</span>
+            <span className="hidden md:inline">•</span>
+            <span>AI & Internal Tools</span>
+            <span className="hidden md:inline">•</span>
+            <span className="font-semibold text-foreground">$20/hr</span>
+          </div>
+
           <div className="flex justify-between items-start flex-wrap gap-4">
-            <h1 className="text-6xl md:text-8xl font-bold tracking-tighter text-foreground">
-              <SplitText delay={0.1}>Hey,</SplitText>
+            <h1 className="text-5xl md:text-7xl font-bold tracking-tighter text-foreground max-w-3xl">
+              <SplitText delay={0.1}>I build the systems that help</SplitText>
               <br />
-              <SplitText delay={0.2}>I&apos;m Abubker.</SplitText>
+              <SplitText delay={0.2}>businesses outgrow their spreadsheets.</SplitText>
             </h1>
             
-            <div className="flex items-center gap-4 bg-white/10 p-2 rounded-full backdrop-blur-sm self-start mt-4 md:mt-0">
-                <span className="px-4 text-sm font-medium text-white">How can i help </span>
-                <Button size="icon" className="rounded-full bg-white text-black hover:bg-white/90">
-                    <ArrowRight className="h-4 w-4" />
+            <div className="flex flex-col gap-3 self-start mt-4 md:mt-0">
+              <Link href="#contact">
+                <Button className="rounded-full bg-white text-black hover:bg-white/90 px-6 py-3 font-semibold">
+                  Get a Production-Ready MVP
+                  <ArrowRight className="h-4 w-4 ml-2" />
                 </Button>
+              </Link>
+              <Link href="#projects">
+                <Button variant="outline" className="rounded-full px-6 py-3 font-semibold border-white/20 hover:bg-white/10">
+                  View My Systems
+                </Button>
+              </Link>
             </div>
           </div>
           
-          <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl font-light">
-            — a Full-Stack Software Engineer
+          <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl font-light">
+            If your team is struggling with manual work, slow internal tools, or a database that doesn&apos;t help you make decisions, I can help. By leveraging the <span className="text-foreground font-medium">T3 Stack (Next.js, tRPC, TypeScript, Prisma/Drizzle)</span>, I deliver full-stack applications with end-to-end type safety. This means fewer bugs, faster deployment, and a product that is ready for real-world use from day one.
           </p>
         </div>
 
@@ -42,7 +61,7 @@ export const Hero = () => {
             Mission-driven Full Stack Developer with over 3 years of hands-on experience building scalable, production-ready web applications.<span className="underline decoration-accent underline-offset-4 text-foreground cursor-pointer"> Specializes in the TypeScript  (React, Next.js, Node.js) </span> with a strong emphasis on clean, maintainable, and well-tested code. Proven ability to deliver impactful internal systems at a major financial institution and high-quality freelance web solutions. 
           </p>
           <p>
-           I bring broad experience from low-level Bash scripts automating installations to integrating chatbot with contact center platform during my previous role. On the freelance side, I&apos;ve helped businesses build strong online presences, showcase their offerings, and attract more customers through clean, responsive websites.
+           oI bring broad experience from low-level Bash scripts automating installations to integrating chatbot with contact center platform. also on the freelance side, I&apos;ve helped businesses build strong online presences, showcase their offerings, and attract more customers through clean, responsive websites.
           </p>
         </div>
       </div>
